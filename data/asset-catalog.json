@@ -1,0 +1,79 @@
+{
+  "version": "1.0.0",
+  "unit": "meter",
+  "coordinateSystem": "Y-up",
+  "assets": [
+    {
+      "id": "tree_pine_stylized_01",
+      "name": "Stylized Pine Tree 01",
+      "category": "vegetation",
+      "format": "glb",
+      "url": "/assets/models/tree_pine_stylized_01.glb",
+      "license": "CC0-1.0",
+      "source": "Kenney Nature Kit / Poly Pizza",
+      "triangles": 420,
+      "lodLevels": 2,
+      "tags": ["tree", "pine", "forest", "mobile-ready"]
+    },
+    {
+      "id": "tree_oak_stylized_01",
+      "name": "Stylized Oak Tree 01",
+      "category": "vegetation",
+      "format": "glb",
+      "url": "/assets/models/tree_oak_stylized_01.glb",
+      "license": "CC0-1.0",
+      "source": "Quaternius Ultimate Stylized Nature",
+      "triangles": 680,
+      "lodLevels": 2,
+      "tags": ["tree", "oak", "deciduous", "mobile-ready"]
+    },
+    {
+      "id": "bush_temperate_01",
+      "name": "Temperate Bush 01",
+      "category": "vegetation",
+      "format": "glb",
+      "url": "/assets/models/bush_temperate_01.glb",
+      "license": "CC0-1.0",
+      "source": "Quaternius Ultimate Stylized Nature",
+      "triangles": 160,
+      "lodLevels": 1,
+      "tags": ["bush", "foliage", "undergrowth"]
+    },
+    {
+      "id": "rock_granite_01",
+      "name": "Granite Boulder 01",
+      "category": "terrain_prop",
+      "format": "glb",
+      "url": "/assets/models/rock_granite_01.glb",
+      "license": "CC0-1.0",
+      "source": "Poly Haven",
+      "triangles": 340,
+      "lodLevels": 2,
+      "tags": ["rock", "boulder", "shoreline"]
+    },
+    {
+      "id": "building_cottage_01",
+      "name": "Timber Settlement Cottage",
+      "category": "architecture",
+      "format": "glb",
+      "url": "/assets/models/building_cottage_01.glb",
+      "license": "CC-BY-4.0",
+      "source": "Open3D Modular Pack",
+      "triangles": 1450,
+      "lodLevels": 2,
+      "tags": ["building", "settlement", "modular"]
+    },
+    {
+      "id": "prop_wooden_dock_01",
+      "name": "Lakeside Wooden Dock",
+      "category": "prop",
+      "format": "glb",
+      "url": "/assets/models/prop_wooden_dock_01.glb",
+      "license": "CC0-1.0",
+      "source": "Kenney Nature Kit",
+      "triangles": 280,
+      "lodLevels": 1,
+      "tags": ["dock", "water", "lake"]
+    }
+  ]
+}
