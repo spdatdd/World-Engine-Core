@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Build & coverage
+dist/
+coverage/
+
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Editor & OS temporary files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+*.tmp
